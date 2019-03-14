@@ -3,13 +3,13 @@
 ### git init
 ### git add README.md
 ### git commit -m "first commit"
-### git remote add origin https://github.com/seankross/womp.git
+### git remote add origin https://github.com/gitname/repository.git
 ### git push -u origin master
 ## Push an existing repository from the command line
-### git remote add origin https://github.com/seankross/womp.git
+### git remote add origin https://github.com/gitname/repository.git
 ### git push -u origin master
 
-## If it shows "! [rejected] master ->master(non-fast-forward"
+## If it shows "! [rejected] master ->master(non-fast-forward")
 
 ### try:
 
